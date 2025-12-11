@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SMTrack - Add clock",
+  "description": "Real-time minimalist monitoring system for freezer temperature anomalies across Thailand, powered by Gemini AI analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
